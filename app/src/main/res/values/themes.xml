@@ -1,0 +1,69 @@
+<resources>
+    <!-- Tema único del estudio (la app es solo oscura): roles Material tomados de los tokens de colors.xml -->
+    <style name="Base.Theme.PFinalMusicPlayer" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/velvet_bg</item>
+        <item name="android:colorBackground">@color/velvet_bg</item>
+
+        <item name="colorPrimary">@color/velvet_accent</item>
+        <item name="colorOnPrimary">@color/velvet_on_accent</item>
+        <item name="colorPrimaryContainer">@color/velvet_surface_active</item>
+        <item name="colorOnPrimaryContainer">@color/velvet_text</item>
+        <item name="colorSecondary">@color/velvet_text_dim</item>
+        <item name="colorOnSecondary">@color/velvet_bg</item>
+        <item name="colorSecondaryContainer">@color/velvet_surface_active</item>
+        <item name="colorOnSecondaryContainer">@color/velvet_text</item>
+
+        <item name="colorSurface">@color/velvet_surface</item>
+        <item name="colorOnSurface">@color/velvet_text</item>
+        <item name="colorSurfaceVariant">@color/velvet_surface_raised</item>
+        <item name="colorOnSurfaceVariant">@color/velvet_text_muted</item>
+        <item name="colorSurfaceContainerLowest">@color/velvet_bg</item>
+        <item name="colorSurfaceContainerLow">@color/velvet_surface</item>
+        <item name="colorSurfaceContainer">@color/velvet_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/velvet_surface_raised</item>
+        <item name="colorSurfaceContainerHighest">@color/velvet_surface_raised</item>
+        <item name="colorOutline">@color/velvet_stroke_strong</item>
+        <item name="colorOutlineVariant">@color/velvet_stroke</item>
+        <item name="colorError">@color/velvet_error</item>
+        <item name="colorOnError">@color/velvet_on_error</item>
+
+        <item name="shapeAppearanceCornerSmall">@style/ShapeAppearance.Velvet.Small</item>
+        <item name="shapeAppearanceCornerMedium">@style/ShapeAppearance.Velvet.Medium</item>
+        <item name="shapeAppearanceCornerLarge">@style/ShapeAppearance.Velvet.Large</item>
+
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.Velvet.Display</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Velvet.Title</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Velvet.Body</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Velvet.Label</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Velvet.Caption</item>
+
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.PFinalMusicPlayer.BottomSheetDialog</item>
+    </style>
+
+    <style name="ShapeAppearance.Velvet.Small" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radius_s</item>
+    </style>
+
+    <style name="ShapeAppearance.Velvet.Medium" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radius_m</item>
+    </style>
+
+    <style name="ShapeAppearance.Velvet.Large" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/radius_l</item>
+    </style>
+
+    <style name="ThemeOverlay.PFinalMusicPlayer.BottomSheetDialog" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.PFinalMusicPlayer.BottomSheet</item>
+    </style>
+
+    <style name="Widget.PFinalMusicPlayer.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <!-- Material pinta el panel con su propia forma y este tinte; transparente dejaba ver el reproductor (UI-2) -->
+        <item name="backgroundTint">@color/velvet_surface</item>
+        <item name="android:background">@drawable/bg_velvet_sheet_surface</item>
+    </style>
+
+    <style name="Theme.PFinalMusicPlayer" parent="Base.Theme.PFinalMusicPlayer" />
+</resources>

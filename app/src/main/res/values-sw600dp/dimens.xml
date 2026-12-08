@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tablet: títulos más amplios -->
+    <dimen name="type_display">32sp</dimen>
+    <dimen name="type_title">22sp</dimen>
+
+    <!-- Tablet base (sw600dp): proporciones de estudio equilibradas -->
+    <dimen name="player_land_padding_h">36dp</dimen>
+    <dimen name="player_land_padding_bottom">20dp</dimen>
+    <dimen name="player_portrait_padding_h">40dp</dimen>
+    <dimen name="player_portrait_console_margin_h">0dp</dimen>
+    <dimen name="player_counter_text_size">14sp</dimen>
+    <dimen name="player_counter_pad_h">16dp</dimen>
+    <dimen name="player_counter_pad_v">6dp</dimen>
+    <dimen name="player_cover_size">280dp</dimen>
+    <dimen name="player_vinyl_size">258dp</dimen>
+    <dimen name="player_portrait_cover_size">320dp</dimen>
+    <dimen name="player_portrait_vinyl_size">296dp</dimen>
+    <dimen name="player_cover_radius">24dp</dimen>
+    <dimen name="player_console_max_width">540dp</dimen>
+    <dimen name="player_console_pad_h">28dp</dimen>
+    <dimen name="player_console_pad_v">22dp</dimen>
+    <dimen name="player_title_size">26sp</dimen>
+    <dimen name="player_artist_size">16sp</dimen>
+    <dimen name="player_pills_margin_top">16dp</dimen>
+    <dimen name="player_pill_height">46dp</dimen>
+    <dimen name="player_pill_text_size">13sp</dimen>
+    <dimen name="player_pill_icon_size">17dp</dimen>
+    <dimen name="player_pill_radius">14dp</dimen>
+    <dimen name="player_waveform_height">56dp</dimen>
+    <dimen name="player_waveform_margin_top">16dp</dimen>
+    <dimen name="player_waveform_margin_bottom">8dp</dimen>
+    <dimen name="player_time_text_size">14sp</dimen>
+    <dimen name="player_transport_margin_top">18dp</dimen>
+    <dimen name="player_play_card_size">72dp</dimen>
+    <dimen name="player_play_card_radius">36dp</dimen>
+    <dimen name="player_play_icon_size">34dp</dimen>
+</resources>

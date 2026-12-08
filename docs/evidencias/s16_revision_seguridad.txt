@@ -1,0 +1,5 @@
+AIDJ-20..AIDJ-23 — verificación de seguridad y sanitización de entrada
+Resultado: requisitos cumplidos; se reforzaron las pruebas AIDJ-20 (delimitadores exactos, U+2028/2029/0085/202E, N+2 líneas, historial) y AIDJ-23 (respuesta exacta), se limpia el historial y la lista de dominios exige puerto 443, sin @ ni caracteres de control.
+Prueba de mutación: quitar la neutralización de delimitadores hace fallar AIDJ-20; restaurado.
+Riesgo residual aceptado: la lista confía en todos los subdominios de jamendo.com, openverse.org, hearthis.at y hearthis.app (fijar hosts exactos podría bloquear pistas legítimas).
+No ejecutado: verificación de respaldo real en dispositivo (adb bmgr) para AIDJ-22; la prueba es estructural.

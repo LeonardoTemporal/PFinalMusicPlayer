@@ -1,0 +1,53 @@
+services:
+  tmp-pfinal-music-ai-api:
+    build: .
+    container_name: tmp-pfinal-music-ai-api
+    env_file:
+      - .env
+    volumes:
+      - ./secrets:/run/secrets:ro
+    ports: []
+    mem_limit: 256m
+    cpus: 0.5
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+    restart: unless-stopped
+    networks:
+      - tmp-pfinal-music-ai-net
+
+  tmp-pfinal-music-ai-tunnel:
+    image: cloudflare/cloudflared:2026.8.3
+    container_name: tmp-pfinal-music-ai-tunnel
+    command: tunnel --no-autoupdate --url http://tmp-pfinal-music-ai-api:8000
+    mem_limit: 128m
+    cpus: 0.25
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+    depends_on:
+      - tmp-pfinal-music-ai-api
+    restart: unless-stopped
+    networks:
+      - tmp-pfinal-music-ai-net
+
+networks:
+  tmp-pfinal-music-ai-net:
+    name: tmp-pfinal-music-ai-net
+    driver: bridge

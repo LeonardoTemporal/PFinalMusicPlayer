@@ -1,0 +1,54 @@
+# Android / Gradle
+*.iml
+.gradle/
+/local.properties
+local.properties
+/build/
+**/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# Android Studio / IntelliJ
+/.idea/caches/
+/.idea/libraries/
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/other.xml
+/.idea/shelf/
+
+# Binarios compilados y firmas
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+
+# Variables de entorno y secretos
+.env
+**/.env
+**/.env.*
+!**/.env.example
+**/secrets/*
+!**/secrets/README.md
+*.pem
+*.key
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Sistema operativo y temporales
+.DS_Store
+Thumbs.db
+*~
+*.tmp
+*.bak

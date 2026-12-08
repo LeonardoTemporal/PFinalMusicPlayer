@@ -1,0 +1,13 @@
+MED-4 — Contrato de primer plano del servicio de reproducción
+Dispositivo: Pixel_10_Pro (AVD), Android API 37
+Prueba: MusicPlaybackServiceContractTest.med4_arranqueEnPrimerPlanoSinPistaActiva_noCierraLaAppNiDejaNotificacion
+
+ANTES (comportamiento previo simulado: detenerse sin startForeground):
+12-04 17:43:14.265   684  1210 W ActivityManager: Bringing down service while still waiting for start foreground: ServiceRecord{a73c48 u0 com.example.pfinalmusicplayer/.media.MusicPlaybackService c:com.example.pfinalmusicplayer}
+12-04 17:43:14.279  8780  8780 E AndroidRuntime: FATAL EXCEPTION: main
+12-04 17:43:14.279  8780  8780 E AndroidRuntime: android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{a73c48 u0 com.example.pfinalmusicplayer/.media.MusicPlaybackService c:com.example.pfinalmusicplayer}
+12-04 17:43:14.279  8780  8780 E AndroidRuntime: 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2525)
+12-04 17:43:14.283  8780  8780 D MonitoringInstr: android.app.RemoteServiceException$ForegroundServiceDidNotStartInTimeException: Context.startForegroundService() did not then call Service.startForeground(): ServiceRecord{a73c48 u0 com.example.pfinalmusicplayer/.media.MusicPlaybackService c:com.example.pfinalmusicplayer}
+12-04 17:43:14.283  8780  8780 D MonitoringInstr: 	at android.app.ActivityThread.generateForegroundServiceDidNotStartInTimeException(ActivityThread.java:2525)
+
+DESPUÉS (con AtencionArranqueServicio): prueba instrumentada 1/1 en verde; 0 líneas de 'did not then call Service.startForeground' o 'FATAL EXCEPTION' en logcat.

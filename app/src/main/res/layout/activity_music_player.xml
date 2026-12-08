@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/playerRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MusicPlayerActivity">
+
+    <!-- Capa ambiental: carátula desenfocada por GPU (solo Android 12+) -->
+    <ImageView
+        android:id="@+id/ambientCover"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop"
+        android:visibility="gone"
+        tools:ignore="ContentDescription" />
+
+    <!-- Aurora reactiva GPU (AGSL RuntimeShader en Android 13+ o halo radial previo) -->
+    <com.example.pfinalmusicplayer.visualizer.AuroraShaderView
+        android:id="@+id/auroraView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+<LinearLayout
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingHorizontal="24dp"
+    android:paddingBottom="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="48dp"
+        android:orientation="horizontal"
+        android:paddingTop="4dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="@dimen/touch_target"
+            android:layout_height="@dimen/touch_target"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/player_back_desc"
+            android:padding="12dp"
+            android:src="@drawable/ic_back" />
+
+        <ImageView
+            android:id="@+id/btnAiDj"
+            android:layout_width="@dimen/touch_target"
+            android:layout_height="@dimen/touch_target"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/dj_open"
+            android:padding="12dp"
+            android:src="@drawable/ic_ai_sparkle" />
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+
+            <TextView
+                android:id="@+id/tvTrackCounter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_pill_chip"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="5dp"
+                android:text="@string/player_counter_default"
+                android:textColor="@color/velvet_text_dim"
+                android:textSize="12sp" />
+
+        </FrameLayout>
+
+        <ImageView
+            android:id="@+id/btnFavoriteTrack"
+            android:layout_width="@dimen/touch_target"
+            android:layout_height="@dimen/touch_target"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/fav_toggle_desc"
+            android:padding="12dp"
+            android:src="@drawable/ic_heart_outline" />
+
+        <ImageView
+            android:id="@+id/btnAddToPlaylist"
+            android:layout_width="@dimen/touch_target"
+            android:layout_height="@dimen/touch_target"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/playlist_add_desc"
+            android:padding="12dp"
+            android:src="@drawable/ic_playlist_add" />
+
+        <ImageView
+            android:id="@+id/btnStudio"
+            android:layout_width="@dimen/touch_target"
+            android:layout_height="@dimen/touch_target"
+            android:layout_marginEnd="2dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/studio_open"
+            android:padding="12dp"
+            android:src="@drawable/ic_equalizer" />
+
+        <TextView
+            android:id="@+id/btnSpeed"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_pill_chip"
+            android:clickable="true"
+            android:contentDescription="@string/player_speed_desc"
+            android:focusable="true"
+            android:gravity="center"
+            android:minWidth="46dp"
+            android:minHeight="36dp"
+            android:paddingHorizontal="10dp"
+            android:text="@string/player_speed_default"
+            android:textColor="@color/studio_text_primary"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <com.example.pfinalmusicplayer.VinylDiscView
+            android:id="@+id/vinylDisc"
+            android:layout_width="216dp"
+            android:layout_height="216dp"
+            android:layout_gravity="center" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/coverCard"
+            android:layout_width="236dp"
+            android:layout_height="236dp"
+            android:layout_gravity="center"
+            app:cardBackgroundColor="@color/studio_surface"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="18dp"
+            app:strokeColor="@color/velvet_glass"
+            app:strokeWidth="1dp">
+
+            <ImageView
+                android:id="@+id/icono"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/player_cover_desc"
+                android:scaleType="centerCrop" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/titulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="marquee"
+        android:fontFamily="@font/velvet_display"
+        android:gravity="center"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:text="@string/lib_title_placeholder"
+        android:textColor="@color/studio_text_primary"
+        android:textSize="24sp" />
+
+    <TextView
+        android:id="@+id/artistaPlayer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="1"
+        android:text="@string/player_artist_default"
+        android:textColor="@color/studio_text_secondary"
+        android:textSize="15sp" />
+
+    <LinearLayout
+        android:id="@+id/studioPillsRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_studio_dock_bar"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="5dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/chipVisualizerMode"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_weight="0.96"
+            android:contentDescription="@string/vis_mode_desc"
+            android:ellipsize="end"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:letterSpacing="0"
+            android:maxLines="1"
+            android:minWidth="0dp"
+            android:paddingHorizontal="8dp"
+            android:text="@string/vis_mode_wave"
+            android:textAllCaps="false"
+            android:textColor="@color/studio_text_primary"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/velvet_surface_active"
+            app:cornerRadius="13dp"
+            app:icon="@drawable/ic_waveform"
+            app:iconGravity="textStart"
+            app:iconPadding="5dp"
+            app:iconSize="15dp"
+            app:iconTint="@color/studio_text_primary"
+            app:strokeColor="@color/velvet_stroke_strong"
+            app:strokeWidth="1dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/chipLyrics"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_marginHorizontal="5dp"
+            android:layout_weight="0.88"
+            android:contentDescription="@string/lyrics_open_desc"
+            android:ellipsize="end"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:letterSpacing="0"
+            android:maxLines="1"
+            android:minWidth="0dp"
+            android:paddingHorizontal="8dp"
+            android:text="@string/lyrics_open"
+            android:textAllCaps="false"
+            android:textColor="@color/studio_text_primary"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/velvet_surface_active"
+            app:cornerRadius="13dp"
+            app:icon="@drawable/ic_lyrics"
+            app:iconGravity="textStart"
+            app:iconPadding="5dp"
+            app:iconSize="15dp"
+            app:iconTint="@color/studio_text_primary"
+            app:strokeColor="@color/velvet_stroke_strong"
+            app:strokeWidth="1dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/chipFetchArt"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_weight="1.16"
+            android:contentDescription="@string/hd_cover_desc"
+            android:ellipsize="end"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:letterSpacing="0"
+            android:maxLines="1"
+            android:minWidth="0dp"
+            android:paddingHorizontal="8dp"
+            android:text="@string/hd_cover_fetch"
+            android:textAllCaps="false"
+            android:textColor="@color/studio_text_primary"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/velvet_surface_active"
+            app:cornerRadius="13dp"
+            app:icon="@drawable/ic_hd_cover"
+            app:iconGravity="textStart"
+            app:iconPadding="5dp"
+            app:iconSize="15dp"
+            app:iconTint="@color/studio_text_primary"
+            app:strokeColor="@color/velvet_stroke_strong"
+            app:strokeWidth="1dp" />
+
+    </LinearLayout>
+
+    <com.example.pfinalmusicplayer.AudioWaveformView
+        android:id="@+id/waveformView"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <SeekBar
+            android:id="@+id/seekbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:progressDrawable="@drawable/bg_seekbar_track"
+            android:splitTrack="false"
+            android:thumb="@drawable/thumb_seekbar" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:orientation="horizontal"
+            android:paddingHorizontal="6dp">
+
+            <TextView
+                android:id="@+id/tiempo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFeatureSettings="tnum"
+                android:text="@string/player_time_default"
+                android:textColor="@color/velvet_text_dim"
+                android:textSize="13sp" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/tiempoTotal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFeatureSettings="tnum"
+                android:text="@string/player_time_default"
+                android:textColor="@color/velvet_text_dim"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:layout_marginBottom="8dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/btnRepeat"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/player_repeat_desc"
+                android:padding="12dp"
+                android:src="@drawable/ic_repeat" />
+
+            <View
+                android:id="@+id/dotRepeat"
+                android:layout_width="5dp"
+                android:layout_height="5dp"
+                android:background="@drawable/ic_dot_indicator"
+                android:visibility="invisible" />
+
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/previa"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/player_prev_desc"
+            android:padding="10dp"
+            android:src="@drawable/skip_previous_24" />
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.3">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/playPauseCard"
+                android:layout_width="68dp"
+                android:layout_height="68dp"
+                android:layout_gravity="center"
+                android:clickable="true"
+                android:focusable="true"
+                app:cardBackgroundColor="@color/studio_accent"
+                app:cardCornerRadius="34dp"
+                app:cardElevation="8dp"
+                app:strokeWidth="0dp">
+
+                <ImageView
+                    android:id="@+id/playpausa"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/lib_play_pause_desc"
+                    android:src="@drawable/ic_pause_filled" />
+
+            </com.google.android.material.card.MaterialCardView>
+
+        </FrameLayout>
+
+        <ImageView
+            android:id="@+id/siguiente"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/player_next_desc"
+            android:padding="10dp"
+            android:src="@drawable/skip_next_24" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/btnShuffle"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/player_shuffle_desc"
+                android:padding="12dp"
+                android:src="@drawable/ic_shuffle" />
+
+            <View
+                android:id="@+id/dotShuffle"
+                android:layout_width="5dp"
+                android:layout_height="5dp"
+                android:background="@drawable/ic_dot_indicator"
+                android:visibility="invisible" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
+
+</FrameLayout>

@@ -1,0 +1,70 @@
+Verificación — nombre «Velvet», teclado del buscador en tableta y paneles opacos — 2026-12-05
+Ningún valor secreto aparece en este registro.
+
+Origen
+- En pruebas sobre una Galaxy Tab S10 Ultra, el buscador se seleccionaba pero no salía el teclado. En teléfono sí salía.
+- Se actualizó el nombre visible para que la app deje de llamarse como el proyecto y se llame como la solución: «Velvet».
+- Al tomar capturas para la documentación apareció un tercer fallo: los paneles Estudio acústico, Letras y Velvet AI dejaban ver el reproductor detrás.
+
+Entorno
+- Emulador Pixel_10_Pro en modo de solo lectura (-read-only): Android 17 (API 37). El AVD tiene teclado físico (hw.keyboard=yes, keysexposed-qwerty).
+- Pantalla de tableta simulada con wm size 1848x2960 y wm density 320 (ancho mínimo 924 dp, usa layout-sw600dp). En horizontal: 2960x1848.
+- show_ime_with_hard_keyboard=1 para que el teclado en pantalla conviva con el teclado físico del emulador.
+
+1. Teclado del buscador (LIB-4, LIB-5)
+Antes del cambio (APK con el código anterior)
+- Teléfono 1280x2856, toque con el dedo: etBuscar enfocado, mInputShown=true, mImeWindowVis=3.
+- Tableta vertical, toque con el dedo: enfocado, mInputShown=true. Captura revisada: teclado dividido visible.
+- Tableta horizontal, toque con el dedo: enfocado, mInputShown=true.
+- Tableta vertical, toque con lápiz (input stylus tap): enfocado, mInputShown=true.
+- Tableta con show_ime_with_hard_keyboard=0: el teclado de Google se mostró igual.
+=> El fallo NO se reprodujo en el emulador. Causas probables en el dispositivo real: teclado físico o funda con teclado conectados, S Pen con «S Pen a texto», o una carrera de tiempo propia de One UI.
+   Dos diagnósticos independientes (análisis del código y búsqueda en documentación de Android y Samsung) coincidieron.
+
+Riesgo en el código, corregido
+- La app pedía el teclado con InputMethodManager.SHOW_IMPLICIT. La documentación de Android indica que el sistema puede ignorar una petición implícita,
+  y lo hace cuando el dispositivo informa un teclado físico.
+- La petición se hacía en el mismo instante del cambio de foco. El único reintento (60 ms) solo ocurría al hacer clic, y el primer toque solo enfoca: no hace clic.
+- Ahora: petición directa (flags 0 y WindowInsetsController), en el siguiente ciclo, con hasta 3 intentos separados por 250 ms mientras el teclado no se vea y el buscador siga enfocado.
+  Se cancela al salir de la pantalla, al perder el foco o al ocultar el teclado. Si se agotan los intentos con un teclado físico conectado, se muestra el aviso lib_hardware_keyboard_hint, una sola vez por pantalla.
+- La decisión vive en library/PoliticaTecladoBusqueda.kt (lógica pura). Pruebas: SearchKeyboardTest (6 pruebas, LIB-4 y LIB-5).
+
+Después del cambio
+- Tableta vertical y horizontal: mInputShown=true y mImeWindowVis=3.
+  ImeTracker: la petición del propio campo (fromUser true) y un solo intento de la app. Ese intento se cancela por redundante (PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES).
+  El teclado aparece ~290 ms después del toque y no hubo reintentos extra. Captura: s22_tableta_teclado.png (se recortó la lista de canciones del catálogo, que traía un título con una palabra ofensiva).
+- Aviso de LIB-5 sin observar en el emulador: su teclado siempre aparece. Queda la prueba en la tableta real con teclado físico.
+
+2. Nombre visible (UI-8)
+- strings.xml: app_name = Velvet. El manifiesto solo declara la etiqueta de la aplicación (@string/app_name).
+- aapt2 dump badging del APK: application-label:'Velvet'.
+- Diálogo de permiso del sistema: «Allow Velvet to access music and audio on this device?». Captura: s22_permiso_velvet.png.
+- Sin cambiar applicationId (com.example.pfinalmusicplayer): el APK nuevo se instala como actualización y conserva favoritos y playlists.
+
+3. Paneles opacos (UI-2, fallo nuevo)
+- Síntoma: en Estudio acústico y Velvet AI se veían a través del panel el título, los botones y la carátula del reproductor.
+- Causa: Material 3 sustituye el fondo del panel por su propia forma pintada con backgroundTint, y el tema lo dejaba transparente por omisión.
+  El android:background del estilo nunca se veía.
+- Solución: backgroundTint = @color/velvet_surface en Widget.PFinalMusicPlayer.BottomSheet.
+  Prueba: VisualIdentityTest.ui2_losPanelesPintanSuSuperficieOpacaConElTokenDeSuperficie (falló antes con «expected @color/velvet_surface, actual @android:color/transparent»).
+- Después: s22_estudio_acustico.png y s22_velvet_ai_respaldo.png con el panel opaco y legible.
+
+4. Velvet AI de punta a punta con el APK final
+- Sin nube configurada (APK local): «sube los graves al 70» -> «(Respaldo local) Refuerzo de graves ajustado al 70 %», indicador «Respaldo local» en ámbar.
+  Captura: s22_velvet_ai_respaldo.png.
+- APK final (URL del túnel y token del servidor), datos borrados para simular primera instalación: indicador «Asistente activo» en verde.
+  «pon algo más relajante y sube un poco los graves» -> respuesta del modelo con 4 acciones: pista seleccionada, sonido nocturno, graves 45 % y ecualizador ajustado.
+  La pista empezó a sonar (mini reproductor en reproducción). Captura: s22_velvet_ai_nube.png.
+- Conocido, impacto bajo: la línea «Sonando/En pausa» del panel no se refresca mientras la pista remota se prepara.
+  Dice «En pausa» aunque la música ya suena.
+
+APK final
+- app/build/outputs/apk/debug/app-debug.apk  9,760,952 bytes  sha256 24e308ca80db005efcb550b31d45d923afe462928a4c9dbed94c3985dee39a97
+  (recompilado a las 15:32 tras limitar el aviso de teclado físico a una vez por pantalla; reemplaza al 391753a2… de las 15:21)
+- Compilación con: testDebugUnitTest lintDebug assembleDebug -> BUILD SUCCESSFUL. URL del túnel actual (/health 200 antes de compilar). Token de 43 caracteres leído del servidor directo al entorno de Gradle.
+- URL y token presentes en el dex (2 apariciones cada uno). Token: 0 apariciones en el registro de compilación y 0 archivos en app/build/reports.
+- El APK de la demo anterior (sha256 4816a0fe…) queda reemplazado. Listo para instalar en teléfono y tableta.
+- Etiqueta en el APK final (aapt2): application-label:'Velvet'. Servidor: /health 200 antes de compilar.
+
+Gates
+- 127 pruebas JVM, 0 fallos (eran 119). Lint: 0 errores, 27 advertencias.

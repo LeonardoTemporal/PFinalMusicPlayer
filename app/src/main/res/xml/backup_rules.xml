@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Respaldo automático en Android 11 o menor (en Android 12+ se usan data_extraction_rules.xml).
+   La configuración de Velvet AI (dirección del servicio y token de la app) nunca sale del teléfono (AIDJ-22).
+-->
+<full-backup-content>
+    <exclude domain="sharedpref" path="velvet_dj_remote.xml" />
+</full-backup-content>

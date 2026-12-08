@@ -1,0 +1,1800 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head><title>Music Player</title></head>
+  <body>
+    <outline text="Music Player">
+      <outline text="XML">
+        <outline text="activity_main">
+          <outline text="Convierte de Constraint a Relative Layout">
+          </outline>
+          <outline text="TextView">
+            <outline text="id">
+              <outline text="canciones">
+              </outline>
+            </outline>
+            <outline text="textColor">
+              <outline text="black">
+              </outline>
+            </outline>
+            <outline text="textSize">
+              <outline text="30sp">
+              </outline>
+            </outline>
+            <outline text="text">
+              <outline text="Canciones">
+              </outline>
+            </outline>
+            <outline text="textStyle">
+              <outline text="bold">
+              </outline>
+            </outline>
+            <outline text="padding">
+              <outline text="10dp">
+              </outline>
+            </outline>
+            <outline text="centerHorizontal">
+              <outline text="true">
+              </outline>
+            </outline>
+          </outline>
+          <outline text="RecyclerView">
+            <outline text="id">
+              <outline text="recicla">
+              </outline>
+            </outline>
+            <outline text="marginTop">
+              <outline text="20dp">
+              </outline>
+            </outline>
+            <outline text="width">
+              <outline text="match_parent">
+              </outline>
+            </outline>
+            <outline text="height">
+              <outline text="wrap_content">
+              </outline>
+            </outline>
+            <outline text="layout_below">
+              <outline text="canciones">
+              </outline>
+            </outline>
+          </outline>
+          <outline text="TextView">
+            <outline text="id">
+              <outline text="sincanciones">
+              </outline>
+            </outline>
+            <outline text="width">
+              <outline text="wrap_content">
+              </outline>
+            </outline>
+            <outline text="height">
+              <outline text="wrap_content">
+              </outline>
+            </outline>
+            <outline text="visibility">
+              <outline text="gone">
+              </outline>
+            </outline>
+            <outline text="text">
+              <outline text="NO SE ENCONTRARON CANCIONES">
+              </outline>
+            </outline>
+            <outline text="centerInParent">
+              <outline text="true">
+              </outline>
+            </outline>
+          </outline>
+        </outline>
+        <outline text="Crear music_item.xml">
+          <outline text="Boton derecho end res -&gt; layout">
+            <outline text="new">
+              <outline text="Layout Resourse File">
+              </outline>
+            </outline>
+          </outline>
+        </outline>
+        <outline text="music_item.xml">
+          <outline text="Cambiar de Constraint Layout a Relative Layout">
+          </outline>
+          <outline text="Declaraciones en RelativeLayout">
+            <outline text="padding">
+              <outline text="10dp">
+              </outline>
+            </outline>
+            <outline text="marginTop">
+              <outline text="5dp">
+              </outline>
+            </outline>
+            <outline text="marginBottom">
+              <outline text="5dp">
+              </outline>
+            </outline>
+            <outline text="marginStart">
+              <outline text="5dp">
+              </outline>
+            </outline>
+            <outline text="marginEnd">
+              <outline text="5dp">
+              </outline>
+            </outline>
+            <outline text="background">
+              <outline text='"#F9F9CD"'>
+              </outline>
+            </outline>
+          </outline>
+          <outline text="ImageView">
+            <outline text="id">
+              <outline text="imagen">
+              </outline>
+            </outline>
+            <outline text="width">
+              <outline text="36dp">
+              </outline>
+            </outline>
+            <outline text="height">
+              <outline text="36dp">
+              </outline>
+            </outline>
+            <outline text="centerVertical">
+              <outline text="true">
+              </outline>
+            </outline>
+            <outline text="padding">
+              <outline text="5dp">
+              </outline>
+            </outline>
+            <outline text="src">
+              <outline text='"@drawable/ic_baseline_music_note_24"'>
+              </outline>
+            </outline>
+          </outline>
+          <outline text="TextView">
+            <outline text="id">
+              <outline text="titulo">
+              </outline>
+            </outline>
+            <outline text="width">
+              <outline text="match_parent">
+              </outline>
+            </outline>
+            <outline text="height">
+              <outline text="wrap_content">
+              </outline>
+            </outline>
+            <outline text="layout_toEndOf">
+              <outline text="imagen">
+              </outline>
+            </outline>
+            <outline text="text">
+              <outline text='"Tittulo Cancion"'>
+              </outline>
+            </outline>
+            <outline text="centerVertical">
+              <outline text="true">
+              </outline>
+            </outline>
+            <outline text="maxLines">
+              <outline text="1">
+              </outline>
+            </outline>
+            <outline text="ellipsize">
+              <outline text="end">
+              </outline>
+            </outline>
+            <outline text="textColor">
+              <outline text="black">
+              </outline>
+            </outline>
+            <outline text="padding">
+              <outline text="10dp">
+              </outline>
+            </outline>
+          </outline>
+        </outline>
+        <outline text="activity_music_player.xml">
+          <outline text="Cambiar Constraint Layout a Relative Layout">
+          </outline>
+          <outline text="Declaraciones Relative Layout">
+            <outline text="background">
+              <outline text="#9C27B0">
+              </outline>
+            </outline>
+          </outline>
+          <outline text="TextView">
+            <outline text="id">
+              <outline text="titulo">
+              </outline>
+            </outline>
+            <outline text="singleLine">
+              <outline text="true">
+              </outline>
+            </outline>
+            <outline text="ellipsize">
+              <outline text="marquee">
+              </outline>
+            </outline>
+            <outline text="textColor">
+              <outline text="white">
+              </outline>
+            </outline>
+            <outline text="textSize">
+              <outline text="30sp">
+              </outline>
+            </outline>
+            <outline text="layout_margin">
+              <outline text="20dp">
+              </outline>
+            </outline>
+            <outline text="padding">
+              <outline text="20dp">
+              </outline>
+            </outline>
+            <outline text="centerHorizontal">
+              <outline text="true">
+              </outline>
+            </outline>
+            <outline text="text">
+              <outline text="Titulo">
+              </outline>
+            </outline>
+          </outline>
+          <outline text="ImageView">
+            <outline text="id">
+              <outline text="icono">
+              </outline>
+            </outline>
+            <outline text="width">
+              <outline text="240dp">
+              </outline>
+            </outline>
+            <outline text="height">
+              <outline text="240dp">
+              </outline>
+            </outline>
+            <outline text="above">
+              <outline text="controls">
+              </outline>
+            </outline>
+            <outline text="centerHorizontal">
+              <outline text="true">
+              </outline>
+            </outline>
+            <outline text="padding">
+              <outline text="20dp">
+              </outline>
+            </outline>
+            <outline text="src">
+              <outline text="library_music_24">
+              </outline>
+            </outline>
+          </outline>
+          <outline text="Relative Layout">
+            <outline text="Declaraciones Relative Layout">
+              <outline text="id">
+                <outline text="controls">
+                </outline>
+              </outline>
+              <outline text="width">
+                <outline text="match_parent">
+                </outline>
+              </outline>
+              <outline text="height">
+                <outline text="wrap_content">
+                </outline>
+              </outline>
+              <outline text="alignParentBottom">
+                <outline text="true">
+                </outline>
+              </outline>
+              <outline text="padding">
+                <outline text="40dp">
+                </outline>
+              </outline>
+            </outline>
+            <outline text="TextView">
+              <outline text="id">
+                <outline text="tiempo">
+                </outline>
+              </outline>
+              <outline text="text">
+                <outline text="0:00">
+                </outline>
+              </outline>
+              <outline text="alignParentStart">
+                <outline text="true">
+                </outline>
+              </outline>
+              <outline text="layout_below">
+                <outline text="seekbar">
+                </outline>
+              </outline>
+              <outline text="textColor">
+                <outline text="white">
+                </outline>
+              </outline>
+              <outline text="margin">
+                <outline text="20dp">
+                </outline>
+              </outline>
+            </outline>
+            <outline text="TextView">
+              <outline text="id">
+                <outline text="tiempoTotal">
+                </outline>
+              </outline>
+              <outline text="text">
+                <outline text="0:00">
+                </outline>
+              </outline>
+              <outline text="alignParentEnd">
+                <outline text="true">
+                </outline>
+              </outline>
+              <outline text="layout_below">
+                <outline text="seekbar">
+                </outline>
+              </outline>
+              <outline text="textColor">
+                <outline text="white">
+                </outline>
+              </outline>
+              <outline text="margin">
+                <outline text="20dp">
+                </outline>
+              </outline>
+            </outline>
+            <outline text="SeekBar">
+              <outline text="id">
+                <outline text="seekbar">
+                </outline>
+              </outline>
+              <outline text="margin">
+                <outline text="10dp">
+                </outline>
+              </outline>
+              <outline text="backgroundTint">
+                <outline text="white">
+                </outline>
+              </outline>
+            </outline>
+            <outline text="Relative Layout">
+              <outline text="Declaraciones Relative Layout">
+                <outline text="width">
+                  <outline text="match_parent">
+                  </outline>
+                </outline>
+                <outline text="height">
+                  <outline text="wrap_content">
+                  </outline>
+                </outline>
+                <outline text="below">
+                  <outline text="tiempototal">
+                  </outline>
+                </outline>
+                <outline text="padding">
+                  <outline text="20dp">
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="ImageView">
+                <outline text="id">
+                  <outline text="previa">
+                  </outline>
+                </outline>
+                <outline text="width">
+                  <outline text="wrap_content">
+                  </outline>
+                </outline>
+                <outline text="height">
+                  <outline text="wrap_content">
+                  </outline>
+                </outline>
+                <outline text="src">
+                  <outline text="skip_previous_24">
+                  </outline>
+                </outline>
+                <outline text="centerVertical">
+                  <outline text="true">
+                  </outline>
+                </outline>
+                <outline text="alignParentStart">
+                  <outline text="true">
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="ImageView">
+                <outline text="id">
+                  <outline text="siguiente">
+                  </outline>
+                </outline>
+                <outline text="width">
+                  <outline text="wrap_content">
+                  </outline>
+                </outline>
+                <outline text="height">
+                  <outline text="wrap_content">
+                  </outline>
+                </outline>
+                <outline text="src">
+                  <outline text="skip_next_24">
+                  </outline>
+                </outline>
+                <outline text="centerVertical">
+                  <outline text="true">
+                  </outline>
+                </outline>
+                <outline text="alignParentEnd">
+                  <outline text="true">
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="ImageView">
+                <outline text="id">
+                  <outline text="playpausa">
+                  </outline>
+                </outline>
+                <outline text="width">
+                  <outline text="wrap_content">
+                  </outline>
+                </outline>
+                <outline text="height">
+                  <outline text="wrap_content">
+                  </outline>
+                </outline>
+                <outline text="src">
+                  <outline text="pause_circle_outline_24">
+                  </outline>
+                </outline>
+                <outline text="centerInParent">
+                  <outline text="true">
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+          </outline>
+        </outline>
+      </outline>
+      <outline text="Android Manifest">
+        <outline text='&lt;uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" /&gt;'>
+        </outline>
+      </outline>
+      <outline text="Java">
+        <outline text="MainActivity.java">
+          <outline text="MainActivity">
+            <outline text="Declaraciones">
+              <outline text="RecyclerView">
+                <outline text="recyclerView">
+                  <outline text=";">
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="TextView">
+                <outline text="noCancion">
+                  <outline text=";">
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="ArrayList&lt;AudioModel&gt;">
+                <outline text="listaCanciones">
+                  <outline text="=">
+                    <outline text="new">
+                      <outline text="ArrayList&lt;AudioModel&gt;()">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+          </outline>
+          <outline text="onCreate()">
+            <outline text="recyclerView">
+              <outline text="=">
+                <outline text="findViewById(R.id.recicla)">
+                  <outline text=";">
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+            <outline text="noCancion">
+              <outline text="=">
+                <outline text="findViewById(R.id.sincanciones)">
+                  <outline text=";">
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+            <outline text="checarPermiso()">
+              <outline text=";">
+              </outline>
+            </outline>
+          </outline>
+          <outline text="checarPermiso()">
+            <outline text="if">
+              <outline text="(">
+                <outline text="ContextCompat.checkSelfPermission(MainActivity.this, Manifest.permission.READ_EXTERNAL_STORAGE) != PackageManager.PERMISSION_GRANTED)">
+                  <outline text=")">
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="true">
+                <outline text="ActivityCompat.requestPermissions(MainActivity.this, new String[] {Manifest.permission.READ_EXTERNAL_STORAGE}, 100);">
+                </outline>
+              </outline>
+              <outline text="false">
+                <outline text='Log.d("Permiso", "garantizado");'>
+                </outline>
+                <outline text="getMusicList();">
+                </outline>
+              </outline>
+            </outline>
+          </outline>
+          <outline text="onRequestPermission">
+            <outline text="if">
+              <outline text="(">
+                <outline text="(requestCode == 100 &amp;&amp; grantResults.length&gt;0 &amp;&amp; grantResults[0] == PackageManager.PERMISSION_GRANTED)">
+                  <outline text=")">
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="true">
+                <outline text="getMusicList();">
+                </outline>
+              </outline>
+              <outline text="false">
+                <outline text='Toast.makeText(this, "Sin permiso", Toast.LENGTH_SHORT).show();'>
+                </outline>
+                <outline text="checarPermiso();">
+                </outline>
+              </outline>
+            </outline>
+          </outline>
+          <outline text="getMusicList()">
+            <outline text="String[]">
+              <outline text="proyeccion">
+                <outline text="=">
+                  <outline text="{">
+                    <outline text="MediaStore">
+                      <outline text=".">
+                        <outline text="Audio">
+                          <outline text=".">
+                            <outline text="Media">
+                              <outline text=".">
+                                <outline text="TITTLE">
+                                  <outline text=",">
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                    <outline text="MediaStore">
+                      <outline text=".">
+                        <outline text="Audio">
+                          <outline text=".">
+                            <outline text="Media">
+                              <outline text=".">
+                                <outline text="DATA">
+                                  <outline text=",">
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                    <outline text="MediaStore">
+                      <outline text=".">
+                        <outline text="Audio">
+                          <outline text=".">
+                            <outline text="Media">
+                              <outline text=".">
+                                <outline text="DURATION">
+                                  <outline text="}">
+                                    <outline text=";">
+                                    </outline>
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+            <outline text="String">
+              <outline text="seleccion">
+                <outline text="=">
+                  <outline text="MediaStore">
+                    <outline text=".">
+                      <outline text="Audio">
+                        <outline text=".">
+                          <outline text="Media">
+                            <outline text="._ID">
+                              <outline text='" != 0"'>
+                                <outline text=";">
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+            <outline text="Cursor">
+              <outline text="cursor">
+                <outline text="=">
+                  <outline text="getResolver()">
+                    <outline text=".">
+                      <outline text="query">
+                        <outline text="(">
+                          <outline text="MediaStore.Audio.Media.EXTERNAL_CONTENT_URI">
+                            <outline text=",">
+                              <outline text="proyeccion">
+                                <outline text=",">
+                                  <outline text="seleccion">
+                                    <outline text=",">
+                                      <outline text="null">
+                                        <outline text=",">
+                                          <outline text="null">
+                                            <outline text=")">
+                                              <outline text=";">
+                                              </outline>
+                                            </outline>
+                                          </outline>
+                                        </outline>
+                                      </outline>
+                                    </outline>
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+            <outline text="while">
+              <outline text="(">
+                <outline text="cursor.moveToNext()">
+                  <outline text=")">
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="{">
+                <outline text="AudioModel">
+                  <outline text="dataSong">
+                    <outline text="=">
+                      <outline text="new">
+                        <outline text="AudioModel">
+                          <outline text="(">
+                            <outline text="cursor.getString(1)">
+                              <outline text=",">
+                              </outline>
+                            </outline>
+                            <outline text="cursor.getString(0)">
+                              <outline text=",">
+                              </outline>
+                            </outline>
+                            <outline text="cursor.getString(2)">
+                              <outline text=")">
+                                <outline text=";">
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="if">
+                  <outline text="(">
+                    <outline text="new">
+                      <outline text="File(datasong.getRuta()).exists()">
+                        <outline text=")">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                  <outline text="true">
+                    <outline text="listaCanciones.add(datasong)">
+                      <outline text=";">
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="}">
+                </outline>
+              </outline>
+            </outline>
+            <outline text="if">
+              <outline text="(">
+                <outline text="listaCanciones.size() == 0">
+                  <outline text=")">
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="true">
+                <outline text="nocancion.setVisibility(View.VISIBLE);">
+                </outline>
+              </outline>
+              <outline text="false">
+                <outline text="recyclerView.setLayoutManager">
+                  <outline text="(">
+                    <outline text="new">
+                      <outline text="LinearLayoutManager(this)">
+                        <outline text=")">
+                          <outline text=";">
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="recyclerView.setAdapter">
+                  <outline text="(">
+                    <outline text="new">
+                      <outline text="MusicAdapter(listaCanciones, getApplicationContext())">
+                        <outline text=")">
+                          <outline text=";">
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="NOTA">
+                  <outline text="Debes crear la clase java MusicAdapter.java">
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+          </outline>
+        </outline>
+        <outline text="Generar java class, boton derecho en com.example.musicapp y seleccionar new -&gt; java class">
+          <outline text="AudioModel.java">
+            <outline text="Declaraciones">
+              <outline text="String">
+                <outline text="ruta">
+                  <outline text=";">
+                  </outline>
+                </outline>
+                <outline text="titulo">
+                  <outline text=";">
+                  </outline>
+                </outline>
+                <outline text="duracion">
+                  <outline text=";">
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+            <outline text="implements">
+              <outline text="Serializable">
+              </outline>
+            </outline>
+            <outline text="Generar los Constructor">
+              <outline text="boton derecho mouse Generate Constructor">
+              </outline>
+            </outline>
+            <outline text="Generar getters y setters">
+              <outline text="boton derecho mouse Generate getters y setters">
+              </outline>
+            </outline>
+          </outline>
+          <outline text="MusicAdapter">
+            <outline text="Crear metodo">
+              <outline text="public class ViewHolder extends RecyclerView.ViewHolder">
+                <outline text="Crear constructor de ViewHolder usando foco rojo">
+                </outline>
+                <outline text="{">
+                  <outline text="Declaraciones">
+                    <outline text="TextView">
+                      <outline text="titulo">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                    <outline text="ImageView">
+                      <outline text="iconView">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                    <outline text="public ViewHolder(View itemView)">
+                      <outline text="{">
+                      </outline>
+                      <outline text="titulo">
+                        <outline text="=">
+                          <outline text="itemView.findViewById(R.id.titulo)">
+                            <outline text=";">
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                      <outline text="iconView">
+                        <outline text="=">
+                          <outline text="itemView.findViewById(R.id.imagen)">
+                            <outline text=";">
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                      <outline text="}">
+                      </outline>
+                      <outline text="NOTA">
+                        <outline text="Crear music_item.xml en este punto">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+            <outline text="Extender la funcion de la clase del metodo">
+              <outline text="public class MusicAdapter extends RecyclerView.Adapter&lt;MusicAdapter.ViewHolder&gt;">
+              </outline>
+            </outline>
+            <outline text="Foco Rojo">
+              <outline text="Implementar los metodos">
+                <outline text="onCreateViewHolder()">
+                </outline>
+                <outline text="onBindViewHolder()">
+                </outline>
+                <outline text="getItemCount()">
+                </outline>
+              </outline>
+            </outline>
+            <outline text="Declaraciones">
+              <outline text="ArrayList&lt;AudioModel&gt;">
+                <outline text="listaCanciones">
+                  <outline text=";">
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="Context">
+                <outline text="context">
+                  <outline text=";">
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+            <outline text="Crear el constructor">
+              <outline text="public MusicAdapter(ArrayList&lt;AudioModel&gt; listaCanciones, Context context)">
+                <outline text="{">
+                  <outline text="this.listaCanciones">
+                    <outline text="=">
+                      <outline text="listaCanciones">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                  <outline text="this.context">
+                    <outline text="=">
+                      <outline text="context">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                  <outline text="}">
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+            <outline text="onCreateViewHolder()">
+              <outline text="{">
+                <outline text="View">
+                  <outline text="view">
+                    <outline text="=">
+                      <outline text="LayoutInflater.from(context).inflate(R.layout.music_item, parent, false)">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="return">
+                  <outline text="new">
+                    <outline text="MusicAdapter.ViewHolder(view)">
+                      <outline text=";">
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+            <outline text="onBindViewHolder">
+              <outline text="{">
+                <outline text="AudioModel">
+                  <outline text="dataSong">
+                    <outline text="=">
+                      <outline text="listaCanciones.get(position)">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="holder">
+                  <outline text=".">
+                    <outline text="titulo">
+                      <outline text=".">
+                        <outline text="setText">
+                          <outline text="(">
+                            <outline text="datasong.getTitulo()">
+                              <outline text=")">
+                                <outline text=";">
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="holder">
+                  <outline text=".">
+                    <outline text="itemView">
+                      <outline text=".">
+                        <outline text="setOnClickListener(new View.OnClickListener()">
+                          <outline text="{">
+                            <outline text="public void onClick(View view)">
+                            </outline>
+                            <outline text="Crear la java class MyMediaPlayer">
+                            </outline>
+                            <outline text="MyMediaPlayer.getInstance().reset()">
+                              <outline text=";">
+                              </outline>
+                            </outline>
+                            <outline text="MyMediaPlayer.currentIndex = position">
+                              <outline text=";">
+                              </outline>
+                            </outline>
+                            <outline text="Intent">
+                              <outline text="intent">
+                                <outline text="=">
+                                  <outline text="new">
+                                    <outline text="Intent">
+                                      <outline text="(">
+                                        <outline text="context, MusicPlayerActivity.class">
+                                          <outline text=")">
+                                            <outline text=";">
+                                            </outline>
+                                          </outline>
+                                        </outline>
+                                      </outline>
+                                    </outline>
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                            <outline text="Crear la Actividad MusicPlayerActivity">
+                            </outline>
+                            <outline text="intent">
+                              <outline text=".">
+                                <outline text="putExtra">
+                                  <outline text="(">
+                                    <outline text='"Lista"'>
+                                      <outline text=",">
+                                        <outline text="listaCanciones">
+                                          <outline text=")">
+                                            <outline text=";">
+                                            </outline>
+                                          </outline>
+                                        </outline>
+                                      </outline>
+                                    </outline>
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                            <outline text="intent">
+                              <outline text=".">
+                                <outline text="setFlags">
+                                  <outline text="(">
+                                    <outline text="Intent.FLAG_ACTIVITY_NEW_TASK">
+                                      <outline text=")">
+                                        <outline text=";">
+                                        </outline>
+                                      </outline>
+                                    </outline>
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                            <outline text="context">
+                              <outline text=".">
+                                <outline text="startActivity">
+                                  <outline text="(">
+                                    <outline text="intent">
+                                      <outline text=")">
+                                        <outline text=";">
+                                        </outline>
+                                      </outline>
+                                    </outline>
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+            <outline text="getItemCount()">
+              <outline text="{">
+                <outline text="return">
+                  <outline text="listaCanciones.size()">
+                    <outline text="}">
+                      <outline text=";">
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+          </outline>
+          <outline text="MyMediaPlayer">
+            <outline text="Declaraciones">
+              <outline text="public">
+                <outline text="static">
+                  <outline text="MediaPlayer">
+                    <outline text="instance">
+                      <outline text=";">
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="public">
+                <outline text="static">
+                  <outline text="MediaPlayer">
+                    <outline text="getInstance()">
+                      <outline text="{">
+                        <outline text="if">
+                          <outline text="(">
+                            <outline text="instance == null">
+                              <outline text=")">
+                                <outline text="{">
+                                  <outline text="instance = new MediaPlayer()">
+                                    <outline text="}">
+                                    </outline>
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                        <outline text="return">
+                          <outline text="instance">
+                            <outline text=";">
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="public">
+                <outline text="static">
+                  <outline text="int">
+                    <outline text="currentIndex">
+                      <outline text="=">
+                        <outline text="-1">
+                          <outline text=";">
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+          </outline>
+          <outline text="MusicPlayerActivity">
+            <outline text="Declaraciones">
+              <outline text="TextView">
+                <outline text="tiempo">
+                  <outline text=";">
+                  </outline>
+                </outline>
+                <outline text="tiempoTotal">
+                  <outline text=";">
+                  </outline>
+                </outline>
+                <outline text="titulo">
+                  <outline text=";">
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="SeekBar">
+                <outline text="seekBar">
+                  <outline text=";">
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="ImageView">
+                <outline text="siguiente">
+                  <outline text=";">
+                  </outline>
+                </outline>
+                <outline text="atras">
+                  <outline text=";">
+                  </outline>
+                </outline>
+                <outline text="playpausa">
+                  <outline text=";">
+                  </outline>
+                </outline>
+                <outline text="musicIcon">
+                  <outline text=";">
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="ArrayList&lt;AudioModel&gt;">
+                <outline text="listaCanciones">
+                  <outline text=";">
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="AudioModel">
+                <outline text="cancionActual">
+                  <outline text=";">
+                  </outline>
+                </outline>
+              </outline>
+              <outline text="MediaPlayer">
+                <outline text="mediaPlayer">
+                  <outline text="=">
+                    <outline text="MediaPlayer.getInstance()">
+                      <outline text=";">
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+            <outline text="onCreate()">
+              <outline text="{">
+                <outline text="Declaraciones">
+                  <outline text="titulo">
+                    <outline text="=">
+                      <outline text="findViewById(R.id.titulo)">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                  <outline text="tiempo">
+                    <outline text="=">
+                      <outline text="findViewById(R.id.tiempo)">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                  <outline text="tiempoTotal">
+                    <outline text="=">
+                      <outline text="findViewById(R.id.tiempototal)">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                  <outline text="playpausa">
+                    <outline text="=">
+                      <outline text="findViewById(R.id.playpausa)">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                  <outline text="siguiente">
+                    <outline text="=">
+                      <outline text="findViewById(R.id.siguiente)">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                  <outline text="atras">
+                    <outline text="=">
+                      <outline text="findViewById(R.id.previa)">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                  <outline text="musicIcon">
+                    <outline text="=">
+                      <outline text="findViewById(R.id.icono)">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                  <outline text="seekBar">
+                    <outline text="=">
+                      <outline text="(SeekBar)">
+                        <outline text="findViewById(R.id.seekbar)">
+                          <outline text=";">
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="titulo.setSelected(true)">
+                  <outline text=";">
+                  </outline>
+                </outline>
+                <outline text="listaCanciones">
+                  <outline text="=">
+                    <outline text='(ArrayList&lt;AudioModel&gt;) getIntent().getSerializableExtra("Lista")'>
+                      <outline text=";">
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="setResourcesWithMusic()">
+                  <outline text=";">
+                  </outline>
+                </outline>
+                <outline text="MusicPlayerActivity.this.runOnUiThread(new Runnable()">
+                  <outline text="{">
+                    <outline text="@Override">
+                    </outline>
+                    <outline text="public void run()">
+                      <outline text="{">
+                        <outline text="if">
+                          <outline text="(">
+                            <outline text="mediaPlayer">
+                              <outline text="!=">
+                                <outline text="null">
+                                  <outline text=")">
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                          <outline text="true">
+                            <outline text="seekBar">
+                              <outline text=".">
+                                <outline text="setProgress">
+                                  <outline text="(">
+                                    <outline text="mediaPlayer">
+                                      <outline text=".">
+                                        <outline text="getCurrentPosition()">
+                                          <outline text=")">
+                                            <outline text=";">
+                                            </outline>
+                                          </outline>
+                                        </outline>
+                                      </outline>
+                                    </outline>
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                            <outline text="tiempoTotal">
+                              <outline text=".">
+                                <outline text="setText">
+                                  <outline text="(">
+                                    <outline text='Milisegundos(mediaPlayer.getCurrentPosition()+"")'>
+                                      <outline text=")">
+                                        <outline text=";">
+                                        </outline>
+                                      </outline>
+                                    </outline>
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                            <outline text="if">
+                              <outline text="(">
+                                <outline text="mediaPlayer">
+                                  <outline text=".">
+                                    <outline text="isPlaying()">
+                                      <outline text=")">
+                                      </outline>
+                                    </outline>
+                                  </outline>
+                                </outline>
+                              </outline>
+                              <outline text="true">
+                                <outline text="playpausa">
+                                  <outline text=".">
+                                    <outline text="setImageResource(R.drawable.ic_baseline_pause_circle_outline_24)">
+                                      <outline text=";">
+                                      </outline>
+                                    </outline>
+                                  </outline>
+                                </outline>
+                              </outline>
+                              <outline text="false">
+                                <outline text="playpausa">
+                                  <outline text=".">
+                                    <outline text="setImageResource(R.drawable.ic_baseline_play_circle_outline_24)">
+                                      <outline text=";">
+                                      </outline>
+                                    </outline>
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                        <outline text="new">
+                          <outline text="Handler()">
+                            <outline text=".">
+                              <outline text="postDelayed">
+                                <outline text="(">
+                                  <outline text="this">
+                                    <outline text=",">
+                                      <outline text="100">
+                                        <outline text=")">
+                                          <outline text=";">
+                                          </outline>
+                                        </outline>
+                                      </outline>
+                                    </outline>
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="seekBar">
+                  <outline text=".">
+                    <outline text="setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener()">
+                      <outline text="{">
+                        <outline text="@Override">
+                        </outline>
+                        <outline text="public void onProgressChanged(SeekBar seekBar, int i, boolean b)">
+                          <outline text="{">
+                            <outline text="if">
+                              <outline text="(">
+                                <outline text="mediaPlayer != null &amp;&amp; b">
+                                  <outline text=")">
+                                    <outline text="{">
+                                      <outline text="mediaPlayer">
+                                        <outline text=".">
+                                          <outline text="seekTo">
+                                            <outline text="(">
+                                              <outline text="i">
+                                                <outline text=")">
+                                                  <outline text=";">
+                                                  </outline>
+                                                </outline>
+                                              </outline>
+                                            </outline>
+                                          </outline>
+                                        </outline>
+                                      </outline>
+                                    </outline>
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+            <outline text="setResourcesWithMusic()">
+              <outline text="{">
+                <outline text="cancionActual">
+                  <outline text="=">
+                    <outline text="listaCanciones">
+                      <outline text=".">
+                        <outline text="get(MyMediaPlayer.currentIndex)">
+                          <outline text=";">
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="titulo">
+                  <outline text=".">
+                    <outline text="setText">
+                      <outline text="(">
+                        <outline text="cancionActual">
+                          <outline text=".">
+                            <outline text="getTitulo()">
+                              <outline text=")">
+                                <outline text=";">
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="tiempoTotal">
+                  <outline text=".">
+                    <outline text="setText">
+                      <outline text="(">
+                        <outline text="Milisegundos">
+                          <outline text="(">
+                            <outline text="cancionActual.getDuration()">
+                              <outline text=")">
+                                <outline text=";">
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="playpausa">
+                  <outline text=".">
+                    <outline text="setOnClickListener">
+                      <outline text="(">
+                        <outline text="view">
+                          <outline text="-&gt;">
+                            <outline text="Pausa()">
+                              <outline text=")">
+                                <outline text=";">
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="siguiente">
+                  <outline text=".">
+                    <outline text="setOnClickListener">
+                      <outline text="(">
+                        <outline text="view">
+                          <outline text="-&gt;">
+                            <outline text="Siguiente()">
+                              <outline text=")">
+                                <outline text=";">
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="atras">
+                  <outline text=".">
+                    <outline text="setOnClickListener">
+                      <outline text="(">
+                        <outline text="view">
+                          <outline text="-&gt;">
+                            <outline text="Atras()">
+                              <outline text=")">
+                                <outline text=";">
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="PlayMusic()">
+                  <outline text=";">
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+            <outline text="public static String Milisegundos(String duracion)">
+              <outline text="{">
+                <outline text="Long">
+                  <outline text="milisecs">
+                    <outline text="=">
+                      <outline text="Long">
+                        <outline text=".">
+                          <outline text="parseLong(duracion)">
+                            <outline text=";">
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="return">
+                  <outline text="String">
+                    <outline text=".">
+                      <outline text="format">
+                        <outline text="(">
+                          <outline text='"%02d:%02d"'>
+                            <outline text=",">
+                              <outline text="TimeUnit.MILLISECONDS.toMinutes(milisecs) % TimeUnit.HOURS.toMinutes(1)">
+                                <outline text=",">
+                                  <outline text="TimeUnit.MILLISECONDS.toSeconds(milisecs) % TimeUnit.MINUTES.toSeconds(1)">
+                                    <outline text=";">
+                                    </outline>
+                                  </outline>
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="}">
+                </outline>
+              </outline>
+            </outline>
+            <outline text="PlayMusic()">
+              <outline text="{">
+                <outline text="mediaPlayer">
+                  <outline text=".">
+                    <outline text="reset()">
+                      <outline text=";">
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="try">
+                  <outline text="{">
+                    <outline text="mediaPlayer">
+                      <outline text=".">
+                        <outline text="setDataSource">
+                          <outline text="(">
+                            <outline text="cancionActual.getRuta()">
+                              <outline text=")">
+                                <outline text=";">
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                  <outline text="}">
+                    <outline text="catch">
+                      <outline text="(">
+                        <outline text="(IOException e)">
+                          <outline text=")">
+                            <outline text="{">
+                              <outline text="e.printStackTrace()">
+                                <outline text=";">
+                                </outline>
+                              </outline>
+                              <outline text="}">
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="try">
+                  <outline text="{">
+                    <outline text="mediaPlayer">
+                      <outline text=".">
+                        <outline text="prepare()">
+                          <outline text=";">
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                    <outline text="}">
+                      <outline text="catch">
+                        <outline text="(">
+                          <outline text="(IOException e)">
+                            <outline text=")">
+                              <outline text="{">
+                                <outline text="e.printStackTrace()">
+                                  <outline text=";">
+                                  </outline>
+                                </outline>
+                                <outline text="}">
+                                </outline>
+                              </outline>
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="mediaPlayer.start()">
+                  <outline text=";">
+                  </outline>
+                </outline>
+                <outline text="seekBar">
+                  <outline text=".">
+                    <outline text="setProgress">
+                      <outline text="(">
+                        <outline text="0">
+                          <outline text=")">
+                            <outline text=";">
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="seekBar">
+                  <outline text=".">
+                    <outline text="setMax">
+                      <outline text="(">
+                        <outline text="mediaPlayer.getDuration()">
+                          <outline text=")">
+                            <outline text=";">
+                            </outline>
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+            <outline text="Siguiente()">
+              <outline text="{">
+                <outline text="if">
+                  <outline text="(">
+                    <outline text="MyMediaPlayer.currentIndex == listaCanciones.size()-1">
+                      <outline text=")">
+                      </outline>
+                    </outline>
+                  </outline>
+                  <outline text="true">
+                    <outline text="return">
+                      <outline text=";">
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="myMediaPlayer">
+                  <outline text=".">
+                    <outline text="currentIndex">
+                      <outline text="+=">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="mediaPlayer">
+                  <outline text=".">
+                    <outline text="reset()">
+                      <outline text=";">
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="setResourcesWithMusic()">
+                  <outline text=";">
+                  </outline>
+                </outline>
+                <outline text="}">
+                </outline>
+              </outline>
+            </outline>
+            <outline text="Atras()">
+              <outline text="{">
+                <outline text="if">
+                  <outline text="(">
+                    <outline text="MyMediaPlayer.currentIndex == 0">
+                      <outline text=")">
+                      </outline>
+                    </outline>
+                  </outline>
+                  <outline text="true">
+                    <outline text="return">
+                      <outline text=";">
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="myMediaPlayer">
+                  <outline text=".">
+                    <outline text="currentIndex">
+                      <outline text="-=">
+                        <outline text=";">
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="mediaPlayer">
+                  <outline text=".">
+                    <outline text="reset()">
+                      <outline text=";">
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+                <outline text="setResourcesWithMusic()">
+                  <outline text=";">
+                  </outline>
+                </outline>
+                <outline text="}">
+                </outline>
+              </outline>
+            </outline>
+            <outline text="Pausa()">
+              <outline text="{">
+                <outline text="if">
+                  <outline text="(">
+                    <outline text="mediaPlayer">
+                      <outline text=".">
+                        <outline text="isPlayin()">
+                          <outline text=")">
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                  <outline text="true">
+                    <outline text="mediaPlayer">
+                      <outline text=".">
+                        <outline text="pause()">
+                          <outline text=";">
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                  <outline text="false">
+                    <outline text="mediaPlayer">
+                      <outline text=".">
+                        <outline text="start()">
+                          <outline text=";">
+                          </outline>
+                        </outline>
+                      </outline>
+                    </outline>
+                  </outline>
+                </outline>
+              </outline>
+            </outline>
+          </outline>
+        </outline>
+      </outline>
+    </outline>
+  </body>
+</opml>

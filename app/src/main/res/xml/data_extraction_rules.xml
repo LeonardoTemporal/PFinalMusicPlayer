@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Respaldo en la nube y transferencia entre dispositivos en Android 12+.
+   La configuración de Velvet AI (dirección del servicio y token de la app) nunca sale del teléfono (AIDJ-22).
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="velvet_dj_remote.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="velvet_dj_remote.xml" />
+    </device-transfer>
+</data-extraction-rules>

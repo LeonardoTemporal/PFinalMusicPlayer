@@ -1,0 +1,8 @@
+MED-6..MED-10 — Foco de audio en Pixel_10_Pro (AVD), Android API 37
+MED-7 llamada entrante (adb emu gsm call/cancel): PLAYING -> PAUSED al sonar -> PLAYING al colgar
+MED-10 play durante llamada contestada (gsm accept + media_session play): sigue PAUSED; requestAudioFocus registrado y negado; sin cierres
+MED-10 play en la app durante el timbre: sigue PAUSED; al colgar reanuda (el oyente no pausó)
+MED-6 otra app toma el audio (vista previa de YouTube Music): PLAYING -> PAUSED; la app sale de la pila de foco; al cerrar la otra app sigue PAUSED
+MED-8 en API 26+ la atenuación ante avisos breves la hace el sistema (sin callback); la combinación con la voz de Velvet AI se prueba en JVM
+MED-9 no reproducible en emulador Play Store (difusión protegida requiere root): pendiente manual en teléfono con audífonos
+Cierres (FATAL EXCEPTION) durante toda la sesión: 0

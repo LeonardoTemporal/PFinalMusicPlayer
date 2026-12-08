@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tokens de radio: controles pequeños, botones y filas, tarjetas y paneles -->
+    <dimen name="radius_s">8dp</dimen>
+    <dimen name="radius_m">12dp</dimen>
+    <dimen name="radius_l">20dp</dimen>
+
+    <!-- Objetivo táctil mínimo -->
+    <dimen name="touch_target">48dp</dimen>
+
+    <!-- Escala tipográfica -->
+    <dimen name="type_display">28sp</dimen>
+    <dimen name="type_title">20sp</dimen>
+    <dimen name="type_body">15sp</dimen>
+    <dimen name="type_label">13sp</dimen>
+    <dimen name="type_caption">12sp</dimen>
+
+    <!-- Escalado responsivo del reproductor -->
+    <dimen name="player_land_padding_h">20dp</dimen>
+    <dimen name="player_land_padding_bottom">10dp</dimen>
+    <dimen name="player_portrait_padding_h">24dp</dimen>
+    <dimen name="player_portrait_console_margin_h">0dp</dimen>
+    <dimen name="player_counter_text_size">12sp</dimen>
+    <dimen name="player_counter_pad_h">12dp</dimen>
+    <dimen name="player_counter_pad_v">5dp</dimen>
+    <dimen name="player_cover_size">236dp</dimen>
+    <dimen name="player_vinyl_size">216dp</dimen>
+    <dimen name="player_portrait_cover_size">236dp</dimen>
+    <dimen name="player_portrait_vinyl_size">216dp</dimen>
+    <dimen name="player_cover_radius">20dp</dimen>
+    <dimen name="player_console_max_width">520dp</dimen>
+    <dimen name="player_console_pad_h">24dp</dimen>
+    <dimen name="player_console_pad_v">20dp</dimen>
+    <dimen name="player_title_size">24sp</dimen>
+    <dimen name="player_artist_size">15sp</dimen>
+    <dimen name="player_pills_margin_top">12dp</dimen>
+    <dimen name="player_pill_height">42dp</dimen>
+    <dimen name="player_pill_text_size">12sp</dimen>
+    <dimen name="player_pill_icon_size">15dp</dimen>
+    <dimen name="player_pill_radius">13dp</dimen>
+    <dimen name="player_waveform_height">40dp</dimen>
+    <dimen name="player_waveform_margin_top">10dp</dimen>
+    <dimen name="player_waveform_margin_bottom">8dp</dimen>
+    <dimen name="player_time_text_size">13sp</dimen>
+    <dimen name="player_transport_margin_top">18dp</dimen>
+    <dimen name="player_play_card_size">68dp</dimen>
+    <dimen name="player_play_card_radius">34dp</dimen>
+    <dimen name="player_play_icon_size">32dp</dimen>
+</resources>

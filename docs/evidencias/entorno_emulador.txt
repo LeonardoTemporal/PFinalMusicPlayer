@@ -1,0 +1,5 @@
+Modelo: sdk_gphone16k_x86_64
+AVD: Pixel_10_Pro
+Android Release: 17
+API Level (SDK): 37
+Fecha prueba: 2026-12-01 17:10:52

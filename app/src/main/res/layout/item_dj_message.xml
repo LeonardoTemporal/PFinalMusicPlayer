@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingVertical="5dp">
+
+    <LinearLayout
+        android:id="@+id/bubbleCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_dj_bubble_ai"
+        android:orientation="vertical"
+        android:paddingHorizontal="15dp"
+        android:paddingVertical="11dp">
+
+        <TextView
+            android:id="@+id/tvMessageRole"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:letterSpacing="0.08"
+            android:textAllCaps="true"
+            android:textColor="@color/studio_text_secondary"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            tools:text="VELVET STUDIO" />
+
+        <TextView
+            android:id="@+id/tvMessageBody"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:lineSpacingMultiplier="1.18"
+            android:textColor="@color/studio_text_primary"
+            android:textSize="14sp"
+            tools:text="Pongo synthwave Creative Commons y dejo las 5 bandas optimizadas para audífonos." />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/cgActionBadges"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:visibility="gone"
+            app:chipSpacingHorizontal="6dp"
+            app:chipSpacingVertical="4dp"
+            tools:visibility="visible" />
+
+    </LinearLayout>
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/cgFollowUpSuggestions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="16dp"
+        android:visibility="gone"
+        app:chipSpacingHorizontal="6dp"
+        app:chipSpacingVertical="4dp"
+        tools:visibility="visible" />
+
+</LinearLayout>

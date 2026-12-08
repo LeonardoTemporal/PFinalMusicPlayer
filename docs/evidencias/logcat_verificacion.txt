@@ -1,0 +1,133 @@
+=== PID ===
+22322
+=== DUMPSYS AUDIO (MediaPlayer) ===
+
+>   AudioPlaybackConfiguration piid:87 deviceIds:[2] type:android.media.MediaPlayer u/pid:10237/22322 state:started attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null sessionId:81 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}
+  
+    ducked players piids:
+>   12-02 00:27:03:347 new player piid:87 uid/pid:10237/22322 package:com.example.pfinalmusicplayer type:android.media.MediaPlayer attr:AudioAttributes: usage=USAGE_UNKNOWN content=CONTENT_TYPE_UNKNOWN flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null session:81
+    12-02 00:27:03:439 player piid:87 new AudioAttributes:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MUSIC flags=0x800(FLAG_MUTE_HAPTIC)  tags= bundle=null
+    12-02 00:27:03:689 player piid:87 event:started
+
+
+=== LOGCAT ===
+12-02 00:26:57.175 22322 22322 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-02 00:26:57.381 22322 22322 D CompatChangeReporter: Compat change id reported: 333566037; UID 10237; state: ENABLED
+12-02 00:26:57.507 22322 22322 D nativeloader: Configuring clns-9 for other apk /data/app/~~HSEUO0OqisQNbPpgTXXQvg==/com.example.pfinalmusicplayer-n9xvvcXEbbDEUu3MwYWCqA==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~HSEUO0OqisQNbPpgTXXQvg==/com.example.pfinalmusicplayer-n9xvvcXEbbDEUu3MwYWCqA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.example.pfinalmusicplayer
+--------- beginning of system
+12-02 00:26:57.521 22322 22322 D ActivityThread: Set OS env TMPDIR to /data/user/0/com.example.pfinalmusicplayer/cache
+12-02 00:26:57.530 22322 22322 V GraphicsEnvironment: Currently set values for:
+12-02 00:26:57.530 22322 22322 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-02 00:26:57.531 22322 22322 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-02 00:26:57.531 22322 22322 V GraphicsEnvironment: com.example.pfinalmusicplayer is not listed in per-application setting
+12-02 00:26:57.531 22322 22322 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-02 00:26:57.557 22322 22322 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-02 00:26:57.562 22322 22322 D CompatChangeReporter: Compat change id reported: 407952621; UID 10237; state: ENABLED
+12-02 00:26:57.563 22322 22322 D CompatChangeReporter: Compat change id reported: 419020719; UID 10237; state: ENABLED
+12-02 00:26:57.648 22322 22356 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-02 00:26:57.682 22322 22322 D inalmusicplayer: Initializing ProtoLog
+12-02 00:26:57.682 22322 22322 D ProtoLog: Initializing ProtoLog DataSource
+12-02 00:26:57.743 22322 22356 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-02 00:26:57.744 22322 22356 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-02 00:26:57.744 22322 22356 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-02 00:26:57.836 22322 22322 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-02 00:26:57.852 22322 22356 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-02 00:26:57.852 22322 22356 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-02 00:26:58.273 22322 22322 I inalmusicplayer: hiddenapi: Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/appcompat/widget/ViewUtils; (domain=app, TargetSdkVersion=37) using reflection: allowed
+12-02 00:26:58.339 22322 22322 D CompatChangeReporter: Compat change id reported: 418924588; UID 10237; state: ENABLED
+12-02 00:26:58.342 22322 22322 W HWUI    : Unknown dataspace 0
+12-02 00:26:58.360 22322 22361 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-02 00:26:58.370 22322 22322 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@476dbf9
+12-02 00:26:58.371 22322 22363 D CompatChangeReporter: Compat change id reported: 458413887; UID 10237; state: ENABLED
+12-02 00:26:58.372 22322 22363 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: android.app.Activity$$ExternalSyntheticLambda0@476dbf9
+12-02 00:26:58.376 22322 22322 D AutofillManager: view not autofillable - not passing ime action check
+12-02 00:26:58.376 22322 22322 D AutofillManager: view not autofillable - not passing ime action check
+12-02 00:26:58.379 22322 22322 D VRI[MainActivity]: WindowInsets changed: 1280x2856 statusBars:[0,156,0,0] navigationBars:[0,0,0,72] mandatorySystemGestures:[0,192,0,96] 
+12-02 00:26:58.393 22322 22322 I HWUI    : Using FreeType backend (prop=Auto)
+12-02 00:26:58.416 22322 22322 I Surface : Creating surface for consumer unnamed-22322-0 with slotExpansion=1 for 64 slots
+12-02 00:26:58.418 22322 22322 I Surface : Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-02 00:26:58.556 22322 22368 E MediaMetadataRetrieverJNI: getEmbeddedPicture: Call to getEmbeddedPicture failed.
+12-02 00:26:58.559 22322 22370 E MediaMetadataRetrieverJNI: getEmbeddedPicture: Call to getEmbeddedPicture failed.
+12-02 00:26:58.562 22322 22367 E MediaMetadataRetrieverJNI: getEmbeddedPicture: Call to getEmbeddedPicture failed.
+12-02 00:26:58.578 22322 22369 E MediaMetadataRetrieverJNI: getEmbeddedPicture: Call to getEmbeddedPicture failed.
+12-02 00:26:58.602 22322 22368 E MediaMetadataRetrieverJNI: getEmbeddedPicture: Call to getEmbeddedPicture failed.
+12-02 00:26:58.654 22322 22322 D InsetsController: hide(ime())
+12-02 00:26:58.655 22322 22322 I ImeTracker: com.example.pfinalmusicplayer:b180a4c9: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-02 00:26:59.411 22322 22338 I inalmusicplayer: Compiler allocated 4522KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-02 00:27:03.308 22322 22322 D AudioSystem: onNewServiceWithAdapter: media.audio_flinger service obtained 0x726548c4e5b0
+12-02 00:27:03.343 22322 22322 D AudioSystem: getService: IAudioFlingerService retrieved: 0x7266d8cb62c0  IAudioFlinger cached: 0x726548c4e5b0
+12-02 00:27:03.347 22322 22322 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-02 00:27:03.349 22322 22322 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-02 00:27:03.387 22322 22448 D ProfileInstaller: Installing profile for com.example.pfinalmusicplayer
+12-02 00:27:03.438 22322 22322 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-02 00:27:03.438 22322 22322 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-02 00:27:03.493 22322 22370 E MediaMetadataRetrieverJNI: getEmbeddedPicture: Call to getEmbeddedPicture failed.
+12-02 00:27:03.652 22322 22322 E Surface : fromSurface: Error: view::Surface::fromSurface failed due to null surface.
+12-02 00:27:03.780 22322 22322 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@784a23e
+12-02 00:27:03.781 22322 22363 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: android.app.Activity$$ExternalSyntheticLambda0@784a23e
+12-02 00:27:03.781 22322 22322 D VRI[MusicPlayerActivity]: WindowInsets changed: 1280x2856 statusBars:[0,156,0,0] navigationBars:[0,0,0,72] mandatorySystemGestures:[0,192,0,96] 
+12-02 00:27:03.844 22322 22322 I Surface : Creating surface for consumer unnamed-22322-1 with slotExpansion=1 for 64 slots
+12-02 00:27:03.847 22322 22322 I Surface : Creating surface for consumer VRI[MusicPlayerActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+12-02 00:27:04.120 22322 22322 D AudioSystem: onNewService: media.audio_policy service obtained 0x7266d8cb2df0
+12-02 00:27:04.122 22322 22322 D AudioSystem: getService: IAudioPolicyService retrieved: 0x7266d8cb2df0  cached: 0x7266d8cb2df0
+12-02 00:27:04.123 22322 22322 I AudioPortEventHandler: init: AudioPortEventHandler successfully initialized
+12-02 00:27:04.374 22322 22322 D InsetsController: hide(ime())
+12-02 00:27:04.374 22322 22322 I ImeTracker: com.example.pfinalmusicplayer:fa5469ba: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-02 00:27:04.716 22322 22322 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-02 00:27:04.755 22322 22322 D AutofillManager: view not autofillable - not passing ime action check
+12-02 00:27:04.763 22322 22322 D AutofillManager: view not autofillable - not passing ime action check
+12-02 00:27:24.227 22322 22322 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-02 00:27:24.227 22322 22322 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-02 00:27:24.255 22322 22322 E Surface : fromSurface: Error: view::Surface::fromSurface failed due to null surface.
+12-02 00:27:24.258 22322 22367 E MediaMetadataRetrieverJNI: getEmbeddedPicture: Call to getEmbeddedPicture failed.
+12-02 00:27:26.279 22322 22322 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-02 00:27:26.279 22322 22322 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-02 00:27:26.296 22322 22322 E Surface : fromSurface: Error: view::Surface::fromSurface failed due to null surface.
+12-02 00:27:34.074 22322 22322 D AutofillManager: view not autofillable - not passing ime action check
+12-02 00:27:34.077 22322 22322 I Surface : Creating surface for consumer unnamed-22322-2 with slotExpansion=1 for 64 slots
+12-02 00:27:34.078 22322 22322 I Surface : Creating surface for consumer VRI[MainActivity]#2(BLAST Consumer)2 with slotExpansion=1 for 64 slots
+12-02 00:27:34.123 22322 22369 E MediaMetadataRetrieverJNI: getEmbeddedPicture: Call to getEmbeddedPicture failed.
+12-02 00:27:34.223 22322 22322 D InsetsController: hide(ime())
+12-02 00:27:34.223 22322 22322 I ImeTracker: com.example.pfinalmusicplayer:530dec20: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-02 00:27:34.749 22322 22322 D VRI[MusicPlayerActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-02 00:27:34.781 22322 22322 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-02 00:27:34.782 22322 22363 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: null
+12-02 00:27:34.784 22322 22322 D ViewRootImpl: Skipping stats log for color mode
+12-02 00:27:36.276 22322 22322 D AutofillManager: view not autofillable - not passing ime action check
+12-02 00:27:36.282 22322 22322 I AutofillManager: showAutofillDialog() return false due to improve fill dialog
+12-02 00:27:36.283 22322 22322 I ImeTracker: com.example.pfinalmusicplayer:54c2bff1: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser true userId 0 displayId 0
+12-02 00:27:36.284 22322 22322 D InsetsController: show(ime())
+12-02 00:27:36.285 22322 22322 D InsetsController: Setting requestedVisibleTypes to 511 (was 503)
+12-02 00:27:36.857 22322 22322 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@c62d283
+12-02 00:27:36.858 22322 22363 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: android.view.ImeBackAnimationController@c62d283
+12-02 00:27:36.921 22322 22322 D CompatChangeReporter: Compat change id reported: 417951523; UID 10237; state: ENABLED
+12-02 00:27:37.330 22322 22322 D VRI[MainActivity]: WindowInsets changed: ime:[0,0,0,1008] 
+12-02 00:27:37.344 22322 22322 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.example.pfinalmusicplayer
+12-02 00:27:37.532 22322 22322 I ImeTracker: com.example.pfinalmusicplayer:54c2bff1: onShown
+12-02 00:27:38.961 22322 22322 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-02 00:27:38.961 22322 22322 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-02 00:27:38.991 22322 22322 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+12-02 00:27:38.992 22322 22322 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+12-02 00:27:39.007 22322 22322 E Surface : fromSurface: Error: view::Surface::fromSurface failed due to null surface.
+12-02 00:27:39.039 22322 22322 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@703f17f
+12-02 00:27:39.039 22322 22363 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: android.app.Activity$$ExternalSyntheticLambda0@703f17f
+12-02 00:27:39.040 22322 22322 D VRI[MusicPlayerActivity]: WindowInsets changed: 1280x2856 statusBars:[0,156,0,0] navigationBars:[0,0,0,72] mandatorySystemGestures:[0,192,0,96] 
+12-02 00:27:39.041 22322 22322 I Surface : Creating surface for consumer unnamed-22322-3 with slotExpansion=1 for 64 slots
+12-02 00:27:39.041 22322 22322 I Surface : Creating surface for consumer VRI[MusicPlayerActivity]#3(BLAST Consumer)3 with slotExpansion=1 for 64 slots
+12-02 00:27:39.198 22322 22322 I ImeTracker: system_server:c9f618ef: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-02 00:27:39.203 22322 22322 D VRI[MusicPlayerActivity]: WindowInsets changed: ime:[0,0,0,1008] 
+12-02 00:27:39.281 22322 22322 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@476dbf9
+12-02 00:27:39.281 22322 22363 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: android.app.Activity$$ExternalSyntheticLambda0@476dbf9
+12-02 00:27:39.282 22322 22322 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@30b6203
+12-02 00:27:39.282 22322 22363 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: android.view.ImeBackAnimationController@30b6203
+12-02 00:27:39.291 22322 22322 D InsetsController: hide(ime())
+12-02 00:27:39.291 22322 22322 I ImeTracker: com.example.pfinalmusicplayer:56645d5e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-02 00:27:39.403 22322 22322 I ImeTracker: system_server:5dee0668: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-02 00:27:39.404 22322 22322 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@703f17f
+12-02 00:27:39.404 22322 22322 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-02 00:27:39.404 22322 22363 D WindowOnBackDispatcher: setOnBackInvokedCallbackInfo: android.app.Activity$$ExternalSyntheticLambda0@703f17f
+12-02 00:27:39.406 22322 22322 D VRI[MusicPlayerActivity]: WindowInsets changed: ime:null 
+12-02 00:27:39.779 22322 22322 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-02 00:27:39.817 22322 22322 D AutofillManager: view not autofillable - not passing ime action check
+12-02 00:27:39.831 22322 22322 D AutofillManager: view not autofillable - not passing ime action check
+12-02 00:27:39.831 22322 22356 D HWUI    : endAllActiveAnimators on 0x726598c58bc0 (RippleDrawable) with handle 0x726548c56fb0

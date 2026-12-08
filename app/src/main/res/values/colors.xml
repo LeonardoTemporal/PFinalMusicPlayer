@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tokens de color del estudio Velvet Vinyl: una sola fuente para tema, layouts y vistas propias -->
+
+    <!-- Superficies, de la más profunda a la más elevada -->
+    <color name="velvet_bg">#0D0E1A</color>
+    <color name="velvet_surface">#171929</color>
+    <color name="velvet_surface_raised">#202338</color>
+    <color name="velvet_surface_active">#1D263B</color>
+    <color name="velvet_scrim">#B3111528</color>
+    <color name="velvet_glass">#22FFFFFF</color>
+    <color name="velvet_glass_strong">#33FFFFFF</color>
+
+    <!-- Trazos -->
+    <color name="velvet_stroke">#2E334D</color>
+    <color name="velvet_stroke_strong">#313B60</color>
+
+    <!-- Texto -->
+    <color name="velvet_text">#F8FAFC</color>
+    <color name="velvet_text_dim">#CBD5E1</color>
+    <color name="velvet_text_muted">#A5B4CF</color>
+
+    <!-- Acento de estudio (la portada lo reemplaza en el reproductor, siempre legible) y su texto encima -->
+    <color name="velvet_accent">#22C55E</color>
+    <color name="velvet_accent_stroke">#6622C55E</color>
+    <color name="velvet_on_accent">#06130B</color>
+
+    <!-- Estados -->
+    <color name="velvet_warning_text">#FDE68A</color>
+    <color name="velvet_warning_stroke">#66F59E0B</color>
+    <color name="velvet_warning_fill">#26F59E0B</color>
+    <color name="velvet_error">#F87171</color>
+    <color name="velvet_on_error">#1F0A0A</color>
+
+    <!-- Brillo de la franja de cabina del estudio -->
+    <color name="velvet_cabina_glow">#4464FFDA</color>
+
+    <!-- Vinilo dibujado -->
+    <color name="velvet_vinyl_body">#0E1018</color>
+    <color name="velvet_vinyl_groove">#08090F</color>
+    <color name="velvet_vinyl_spindle">#07080D</color>
+    <color name="velvet_vinyl_shadow">#090A0F</color>
+    <color name="velvet_highlight">#FFFFFF</color>
+
+    <!-- Nombres heredados: apuntan a los tokens para no duplicar valores -->
+    <color name="studio_bg">@color/velvet_bg</color>
+    <color name="studio_surface">@color/velvet_surface</color>
+    <color name="studio_surface_elevated">@color/velvet_surface_raised</color>
+    <color name="studio_text_primary">@color/velvet_text</color>
+    <color name="studio_text_secondary">@color/velvet_text_muted</color>
+    <color name="studio_accent">@color/velvet_accent</color>
+    <color name="studio_stroke">@color/velvet_stroke</color>
+</resources>

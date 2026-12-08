@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Escala tipográfica del estudio: display serif empaquetada para títulos, sans del sistema para leer -->
+
+    <style name="TextAppearance.Velvet.Display" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/velvet_display</item>
+        <item name="android:fontFamily">@font/velvet_display</item>
+        <item name="android:textSize">@dimen/type_display</item>
+        <item name="android:textColor">@color/velvet_text</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextAppearance.Velvet.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/velvet_display</item>
+        <item name="android:fontFamily">@font/velvet_display</item>
+        <item name="android:textSize">@dimen/type_title</item>
+        <item name="android:textColor">@color/velvet_text</item>
+    </style>
+
+    <style name="TextAppearance.Velvet.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textSize">@dimen/type_body</item>
+        <item name="android:textColor">@color/velvet_text</item>
+    </style>
+
+    <style name="TextAppearance.Velvet.Label" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textSize">@dimen/type_label</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/velvet_text_dim</item>
+    </style>
+
+    <style name="TextAppearance.Velvet.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">@dimen/type_caption</item>
+        <item name="android:textColor">@color/velvet_text_muted</item>
+    </style>
+</resources>

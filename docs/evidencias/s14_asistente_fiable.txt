@@ -1,0 +1,6 @@
+AIDJ-6, AIDJ-7, AIDJ-14 en Pixel_10_Pro (AVD), API 37 — asistente apuntado a hosts de prueba vía run-as (sin servidor real)
+AIDJ-7 host inexistente (https://velvet-inexistente.invalid): 'No hay conexión con Velvet AI. Revisa tu internet y toca Reintentar.' + chip Reintentar; reproducción intacta (At Ease PLAYING)
+AIDJ-6 host que nunca responde (https://10.255.255.1): a 4 s indicador de espera; a 9.5 s 'Velvet AI tardó demasiado en responder. Toca Reintentar.'; reproducción intacta
+AIDJ-14 'pausa' enviada al host mudo y panel cerrado de inmediato: 10 s después sigue PLAYING; 0 cierres
+Nota visual detectada durante la prueba: el panel es translúcido y con teclado abierto su encabezado se encima con la barra del reproductor
+Configuración de prueba eliminada del emulador al terminar (shared_prefs/velvet_dj_remote.xml)

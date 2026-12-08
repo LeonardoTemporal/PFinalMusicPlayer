@@ -1,0 +1,4 @@
+UI-4 — capturas en Pixel_10_Pro (AVD), API 37
+s17_biblioteca.png: título de pantalla 'Mi biblioteca' en Young Serif (display); filas, chips y buscador en la sans del sistema.
+s17_reproductor.png: título de pista 'Drifting Away' en Young Serif; artista, tiempos y controles en la sans del sistema; acento de portada (rosa) legible sobre el fondo ambiental.
+Fuente: Young Serif (SIL OFL 1.1), app/src/main/res/font/velvet_display.ttf; licencia en app/src/main/assets/licencias/OFL-YoungSerif.txt.
